@@ -14,7 +14,7 @@ Rust • Solidity • TypeScript • React / Next.js • Solana & EVM
 ---
 
 ## 👋 About Me
-- **Founder @ Webcoin Labs**
+- **Building @ Webcoin Labs**
 - Building **crypto-native payments**, **agentic commerce**, and **onchain infrastructure**
 - Hands-on across **frontend + backend + smart contracts**
 - Interests: **stablecoins, merchant tooling, wallet UX, security & infra**
